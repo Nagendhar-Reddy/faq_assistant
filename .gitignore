@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environment ---
+venv/
+env/
+ENV/
+.venv/
+.env.bak
+
+# --- Django / SQLite ---
+db.sqlite3
+media/
+staticfiles/
+*.log
+
+# --- Environment variables ---
+.env
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
+
+# --- macOS / Windows ---
+.DS_Store
+Thumbs.db
+
+# --- Migrations (optional) ---
+# Uncomment if you want to ignore migrations
+# **/migrations/
+# !**/migrations/__init__.py
+
+# --- PyInstaller / packaging ---
+build/
+dist/
+*.egg-info/
+
+# --- Coverage / test ---
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# --- IDE files ---
+.idea/
+*.iml
